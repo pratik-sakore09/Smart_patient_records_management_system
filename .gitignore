@@ -1,0 +1,18 @@
+# Dependencies and build outputs
+**/node_modules/
+**/dist/
+**/.vite/
+*.exe
+*.obj
+*.o
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+
+# Local patient data and logs
+data/patients.dat
+data/patients.bak
+data/audit.log
+**/*.log

@@ -1,0 +1,41 @@
+Warfarin,Aspirin,HIGH,Severe risk of major bleeding and gastrointestinal hemorrhage
+Warfarin,Ibuprofen,HIGH,Increased risk of severe gastrointestinal bleeding and elevated INR
+Warfarin,Ciprofloxacin,HIGH,CYP2C9 inhibition causes elevated INR and bleeding risk
+Warfarin,Metronidazole,HIGH,CYP2C9 inhibition significantly increases warfarin anticoagulant effect
+Warfarin,Amiodarone,HIGH,Amiodarone inhibits warfarin clearance leading to extreme toxicity and bleeding
+Warfarin,Simvastatin,MEDIUM,Simvastatin competes for CYP metabolism mildly enhancing anticoagulant effect
+Warfarin,Paracetamol,MEDIUM,High sustained paracetamol doses enhance warfarin anticoagulation
+Aspirin,Clopidogrel,MEDIUM,Dual antiplatelet therapy significantly increases overall bleeding risk
+Aspirin,Ibuprofen,HIGH,Ibuprofen antagonizes antiplatelet cardioprotection and compounds ulceration risk
+Aspirin,Naproxen,HIGH,Synergistic GI mucosal damage and competitive COX-1 binding reduces cardioprotection
+Aspirin,Methotrexate,HIGH,Aspirin decreases renal clearance of methotrexate leading to severe toxicity
+Aspirin,Glimepiride,MEDIUM,Salicylates displace sulfonylureas from protein binding increasing hypoglycemia risk
+Clopidogrel,Omeprazole,HIGH,Omeprazole inhibits CYP2C19 bioactivation reducing antiplatelet efficacy
+Clopidogrel,Naproxen,HIGH,Concurrent antiplatelet and NSAID therapy creates high risk of severe bleeding
+Metformin,Cimetidine,MEDIUM,Cimetidine competes for renal cationic transport increasing lactic acidosis risk
+Metformin,Iodinated_Contrast,HIGH,Contrast nephropathy can precipitate fatal metformin lactic acidosis
+Metformin,Insulin,LOW,Additive hypoglycemic effect requires blood glucose monitoring
+Insulin,Atenolol,MEDIUM,Beta blocker masks early hypoglycemia symptoms like tremors and palpitations
+Glimepiride,Ciprofloxacin,HIGH,Fluoroquinolone enhances sulfonylurea effect provoking severe hypoglycemia
+Glimepiride,Fluconazole,HIGH,Inhibition of CYP2C9 causes profound and prolonged hypoglycemia
+Lisinopril,Spironolactone,HIGH,Concomitant potassium retention leads to severe hyperkalemia
+Lisinopril,Ibuprofen,HIGH,NSAID inhibits renal prostaglandins causing acute kidney injury and blunting BP control
+Lisinopril,Naproxen,HIGH,NSAID blunts antihypertensive effect and increases acute kidney injury risk
+Lisinopril,Lithium,HIGH,ACE inhibitors impair lithium excretion leading to severe lithium neurotoxicity
+Amlodipine,Simvastatin,HIGH,Amlodipine increases simvastatin exposure via CYP3A4 inhibition risking rhabdomyolysis
+Amlodipine,Clarithromycin,HIGH,Strong CYP3A4 inhibition increases amlodipine levels causing severe hypotension
+Atenolol,Diltiazem,HIGH,Combined AV node suppression causes severe bradycardia and heart block
+Atenolol,Verapamil,HIGH,Additive negative inotropic and chronotropic effects risk cardiogenic shock
+Atenolol,Digoxin,MEDIUM,Additive depressive effect on AV node conduction risks severe bradycardia
+Atorvastatin,Clarithromycin,HIGH,Potent CYP3A4 inhibition elevates atorvastatin levels risking myopathy
+Atorvastatin,Gemfibrozil,HIGH,Interferes with statin glucuronidation elevating rhabdomyolysis risk
+Simvastatin,Amiodarone,HIGH,Amiodarone CYP3A4 inhibition increases simvastatin levels risking rhabdomyolysis
+Digoxin,Amiodarone,HIGH,Amiodarone reduces renal digoxin clearance by 50% causing digitalis toxicity
+Digoxin,Clarithromycin,HIGH,P-glycoprotein inhibition in gut and kidney doubles digoxin serum concentration
+Methotrexate,Ibuprofen,HIGH,NSAID decreases renal perfusion and tubular secretion inducing fatal toxicity
+Methotrexate,Diclofenac,HIGH,Reduced renal elimination of methotrexate causing bone marrow suppression
+Lithium,Ibuprofen,HIGH,NSAID decreases renal lithium clearance precipitating severe lithium toxicity
+Lithium,Hydrochlorothiazide,HIGH,Thiazide diuretics promote renal lithium reabsorption causing toxicity
+Ciprofloxacin,Theophylline,HIGH,Ciprofloxacin inhibits CYP1A2 leading to theophylline toxicity and seizures
+Ciprofloxacin,Amiodarone,HIGH,Additive prolongation of QT interval increases risk of Torsades de Pointes
+Diclofenac,Ketorolac,HIGH,Severe additive gastrointestinal ulceration and acute renal failure
