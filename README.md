@@ -1,4 +1,5 @@
-# SmartClinic OOPS
+# SmartClinic
+
 
 A student project for patient-record workflows, including a React/Vite dashboard, an Express API, and a C++ console edition.
 
